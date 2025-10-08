@@ -1,0 +1,38 @@
+.outer{
+    background-color:yellow;
+    height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right{
+    height: 500px;
+    border-radius: 20px;
+    width:500px;
+    border: 2px solid black;
+}
+
+.email{
+    font-size: 20px;
+    text-transform:uppercase;
+    margin: 20px;
+}
+
+.password{
+    font-size: 20px;    
+    text-transform: uppercase;
+    margin-left: 18px;
+}
+
+#btn{
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#btn:active{
+    background-color:green;
+}
+

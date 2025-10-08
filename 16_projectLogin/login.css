@@ -1,0 +1,14 @@
+.outer{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://rukminim2.flixcart.com/image/480/640/juk4gi80/poster/5/4/3/large-newposter8189-comics-batman-hd-wallpaper-background-poster-original-imaf5thtgkg3985z.jpeg?q=90);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.inner{
+    border: 2px solid blue;
+    
+}
